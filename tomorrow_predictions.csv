@@ -1,0 +1,11 @@
+resource_name,capacity,historical_bookings,historical_avg_guests,prediction_status,predicted_guests_tomorrow,utilization_rate
+Diuata,4,0,No data,Default estimate,2,50.0%
+Opal,4,0,No data,Default estimate,2,50.0%
+Banahaw,12,0,No data,Default estimate,6,50.0%
+Halcon,6,1,5.0,Estimated (low data),5,83.3%
+Apo,6,0,No data,Default estimate,3,50.0%
+Jade,6,0,No data,Default estimate,3,50.0%
+Cottages 1 to 6,2,0,No data,Default estimate,1,50.0%
+Sapphire,24,0,No data,Default estimate,12,50.0%
+Peninsula 2,16,0,No data,Default estimate,8,50.0%
+Peninsula 1,16,1,14.0,Estimated (low data),14,87.5%
